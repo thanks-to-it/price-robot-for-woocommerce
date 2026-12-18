@@ -1,15 +1,15 @@
-# Copyright (C) 2025 Algoritmika Ltd
+# Copyright (C) 2026 Algoritmika Ltd
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Advanced Conditional Pricing for WooCommerce 2.0.0\n"
+"Project-Id-Version: Advanced Conditional Pricing for WooCommerce 2.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/price-robot-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-06-05T13:54:34+00:00\n"
+"POT-Creation-Date: 2026-12-18T10:32:43+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: price-robot-for-woocommerce\n"
@@ -39,384 +39,390 @@ msgstr ""
 msgid "https://profiles.wordpress.org/algoritmika/"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-admin.php:129
+#: includes/class-alg-wc-price-robot-admin.php:166
 msgid "Price Robot: All Products"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-admin.php:130
+#: includes/class-alg-wc-price-robot-admin.php:167
 msgid "Price Robot: Enabled"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-admin.php:131
+#: includes/class-alg-wc-price-robot-admin.php:168
 msgid "Price Robot: Disabled"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-admin.php:174
+#: includes/class-alg-wc-price-robot-admin.php:195
+#: includes/class-alg-wc-price-robot-admin.php:212
+#: includes/class-alg-wc-price-robot-crons.php:137
+msgid "Access denied."
+msgstr ""
+
+#: includes/class-alg-wc-price-robot-admin.php:235
 msgid "Price Robot Debug"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-admin.php:220
-#: includes/settings/class-alg-wc-price-robot-settings.php:26
+#: includes/class-alg-wc-price-robot-admin.php:288
+#: includes/settings/class-alg-wc-price-robot-settings.php:33
 msgid "Price Robot"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-admin.php:253
+#: includes/class-alg-wc-price-robot-admin.php:327
 msgid "Disable Price Robot"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-admin.php:261
+#: includes/class-alg-wc-price-robot-admin.php:339
 msgid "Enable Price Robot"
 msgstr ""
 
 #. Translators: %s: Time and price.
-#: includes/class-alg-wc-price-robot-admin.php:334
+#: includes/class-alg-wc-price-robot-admin.php:415
 msgid "Last sale: %s"
 msgstr ""
 
 #. Translators: %s: Number of sales.
-#: includes/class-alg-wc-price-robot-admin.php:339
+#: includes/class-alg-wc-price-robot-admin.php:420
 msgid "Timeframe sales: %s"
 msgstr ""
 
 #. Translators: %s: Product ID.
-#: includes/class-alg-wc-price-robot-admin.php:344
+#: includes/class-alg-wc-price-robot-admin.php:425
 msgid "Product ID: %s"
 msgstr ""
 
 #. Translators: %s: Price.
-#: includes/class-alg-wc-price-robot-admin.php:349
+#: includes/class-alg-wc-price-robot-admin.php:430
 msgid "Original price: %s"
 msgstr ""
 
 #. Translators: %s: Date.
-#: includes/class-alg-wc-price-robot-core.php:310
+#: includes/class-alg-wc-price-robot-core.php:442
 msgid "Data last updated on %s."
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-crons.php:51
+#: includes/class-alg-wc-price-robot-crons.php:59
 msgid "Update every minute"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-crons.php:52
+#: includes/class-alg-wc-price-robot-crons.php:60
 msgid "Update hourly"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-crons.php:53
+#: includes/class-alg-wc-price-robot-crons.php:61
 msgid "Update twice daily"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-crons.php:54
+#: includes/class-alg-wc-price-robot-crons.php:62
 msgid "Update daily"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-crons.php:55
+#: includes/class-alg-wc-price-robot-crons.php:63
 msgid "Update weekly"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-crons.php:87
+#: includes/class-alg-wc-price-robot-crons.php:114
 msgid "Once Weekly"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-crons.php:91
+#: includes/class-alg-wc-price-robot-crons.php:118
 msgid "Once a Minute"
 msgstr ""
 
-#: includes/class-alg-wc-price-robot-crons.php:116
-msgid "Price robot data have been updated."
+#: includes/class-alg-wc-price-robot-crons.php:158
+msgid "Price robot data has been updated."
 msgstr ""
 
-#: includes/class-alg-wc-price-robot.php:179
+#: includes/class-alg-wc-price-robot.php:173
 msgid "Settings"
 msgstr ""
 
-#: includes/robots/class-alg-wc-price-robot-abstract.php:66
+#: includes/robots/class-alg-wc-price-robot-abstract.php:84
 msgid "Options"
 msgstr ""
 
-#: includes/robots/class-alg-wc-price-robot-abstract.php:75
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:200
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:48
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:74
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:120
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:128
+#: includes/robots/class-alg-wc-price-robot-abstract.php:93
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:226
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:55
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:81
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:138
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:146
 msgid "Enable"
 msgstr ""
 
-#: includes/robots/class-alg-wc-price-robot-formula.php:58
-#: includes/robots/class-alg-wc-price-robot-formula.php:113
+#: includes/robots/class-alg-wc-price-robot-formula.php:65
+#: includes/robots/class-alg-wc-price-robot-formula.php:128
 msgid "Formula"
 msgstr ""
 
-#: includes/robots/class-alg-wc-price-robot-formula.php:61
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:52
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:50
+#: includes/robots/class-alg-wc-price-robot-formula.php:70
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:59
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:57
 msgid "Applied to all products with <strong>price robot enabled</strong> option."
 msgstr ""
 
-#: includes/robots/class-alg-wc-price-robot-formula.php:108
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:161
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:90
+#: includes/robots/class-alg-wc-price-robot-formula.php:123
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:172
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:111
 msgid "Robot Options"
 msgstr ""
 
 #. Translators: %s: Formula example.
-#: includes/robots/class-alg-wc-price-robot-formula.php:116
+#: includes/robots/class-alg-wc-price-robot-formula.php:131
 msgid "E.g.: %s"
 msgstr ""
 
-#: includes/robots/class-alg-wc-price-robot-formula.php:129
+#: includes/robots/class-alg-wc-price-robot-formula.php:144
 msgid "Advanced Options"
 msgstr ""
 
-#: includes/robots/class-alg-wc-price-robot-formula.php:134
+#: includes/robots/class-alg-wc-price-robot-formula.php:149
 msgid "Shortcode prefix"
 msgstr ""
 
-#: includes/robots/class-alg-wc-price-robot-formula.php:148
+#: includes/robots/class-alg-wc-price-robot-formula.php:164
 msgid "Shortcodes"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:42
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:47
 msgid "Price by Sales"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:45
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:45
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:50
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:50
 msgid "This robot is deprecated. Use \"Formula\" instead. If you disable the robot, its settings section will be removed."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:48
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:55
 msgid "When enabled, modifies the product price based on current product's sales data (last sale price and time since last sale)."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:49
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:56
 msgid "The price will be decreased by <em>Price Change Step (%)</em> amount, if there is less than <em>Sale Rate Goal</em> pieces of product sold in selected <em>Timeframe in Days</em>."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:50
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:57
 msgid "E.g., you set sale rate goal to 0 pieces, timeframe to 30 days, price change step to 5% and products original price to 100$."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:51
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:58
 msgid "If there are no sales for that product in 30 days, then the price is decreased to 95$. If there are no sales for 30 days more, the price is again decreased by 5%. This continues until maximum discount percent is reached."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:166
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:103
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:177
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:114
 msgid "Timeframe in days"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:168
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:179
 msgid "If you modify this timeframe - data must be updated for prices to change. This will be done automatically, according to settings in General section."
 msgstr ""
 
 #. Translators: %s: URL.
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:171
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:107
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:182
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:118
 msgid "You can also <a href=\"%s\">update data manually</a>."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:176
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:112
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:191
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:127
 msgid "You can enter a fraction of a day here, however we do recommend setting one full day at least."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:183
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:201
 msgid "Price change step (%)"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:184
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:202
 msgid "Price change step in percent."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:191
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:213
 msgid "Maximum discount (%)"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:192
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:214
 msgid "Maximum discount from original price in percent."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:199
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:225
 msgid "Limit maximum price"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:201
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:227
 msgid "Limit maximum price to regular product price."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:207
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:233
 msgid "Min stock"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:208
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:234
 msgid "Minimal product stock to apply the price robot. Set zero to disable and handle products with any stock."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:215
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:244
 msgid "Sale rate goal"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:216
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:245
 msgid "Sale rate goal in selected timeframe. Set zero to disable."
 msgstr ""
 
 #. Translators: %1$.2f: Average number of products, %2$d: Number of days.
-#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:219
+#: includes/robots/deprecated/class-alg-wc-price-robot-last-sale.php:248
 msgid "Sales in your shop: on average %1$.2f pieces of each product are sold in %2$d days timeframe."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:42
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:47
 msgid "Final Price"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:48
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:55
 msgid "When enabled, modifies the product price, so that it <strong>includes 99 cents</strong> in it. E.g., if current price is <code>$98.55</code>, robot will change it to <code>$98.99</code>."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:49
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:56
 msgid "The robot changes the product price last, after all other robots made their modifications to the price. This insures that <strong>price is final</strong> and no other changes are made afterwards."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:95
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:116
 msgid "Rounding type"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:96
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:117
 msgid "Select how to round the price before setting 99 cents."
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:102
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:123
 msgid "Round"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:103
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:124
 msgid "Round up"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:104
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:125
 msgid "Round down"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:108
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:129
 msgid "Maximum price"
 msgstr ""
 
-#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:109
+#: includes/robots/deprecated/class-alg-wc-price-robot-pretty-price.php:130
 msgid "Maximum price. Set zero to disable and apply robot to any price."
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:25
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:33
 msgid "General"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:42
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:49
 msgid "Price Robot Options"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:47
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:54
 msgid "Automatic pricing"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:49
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:56
 msgid "This will change products prices on frontend. If disabled, will work in Advisor mode."
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:57
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:64
 msgid "\"Automatic pricing\" option must be enabled."
 msgstr ""
 
 #. Translators: %s: Products page link.
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:60
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:67
 msgid "If disabled, visit WooCommerce %s to enable the robot on per product basis."
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:62
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:79
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:69
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:86
 msgid "products page"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:66
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:73
 msgid "All products"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:73
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:80
 msgid "Debug"
 msgstr ""
 
 #. Translators: %s: Products page link.
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:77
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:84
 msgid "Adds \"Price Robot Debug\" column to WooCommerce %s."
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:87
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:94
 msgid "Data update"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:89
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:96
 msgid "Schedule"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:91
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:102
 msgid "Update data now"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:104
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:115
 msgid "If you modify this timeframe, then data must be updated for prices to change. This will be done automatically, according to the \"Schedule\" option."
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:119
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:137
 msgid "Display as sale"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:121
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:139
 msgid "Display as sale if robot price is lower than original price."
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:127
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:145
 msgid "Variable as single"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:130
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:148
 msgid "Treat variations as single product."
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:131
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:149
 msgid "Makes sense if you are going to have same (equal) prices for all variations of a variable product."
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:132
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:150
 msgid "You may need to clear transients after changing this option."
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:139
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:157
 msgid "Empty/zero product prices"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:140
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:158
 msgid "Process products with empty price"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings-general.php:147
+#: includes/settings/class-alg-wc-price-robot-settings-general.php:165
 msgid "Process products with zero price (i.e., free products)"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings.php:46
+#: includes/settings/class-alg-wc-price-robot-settings.php:53
 msgid "Reset Settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings.php:51
+#: includes/settings/class-alg-wc-price-robot-settings.php:58
 msgid "Reset section settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings.php:52
+#: includes/settings/class-alg-wc-price-robot-settings.php:59
 msgid "Reset"
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings.php:53
+#: includes/settings/class-alg-wc-price-robot-settings.php:60
 msgid "Check the box and save changes to reset."
 msgstr ""
 
-#: includes/settings/class-alg-wc-price-robot-settings.php:97
+#: includes/settings/class-alg-wc-price-robot-settings.php:104
 msgid "Your settings have been reset."
 msgstr ""
